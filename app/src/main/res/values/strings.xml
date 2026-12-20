@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Burn It</string>
+    <string name="prompt_hint">What\'s weighing on you today?</string>
+    <string name="action_burn">Burn It</string>
+    <string name="action_write_another">Write another</string>
+    <string name="ash_message">It\'s ash now. Rest well.</string>
+    <string name="cd_flame_icon">Burn flame</string>
+    <string name="cd_burning_paper">Your note is burning into ash</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Burn It",
+  "description": "A minimal nightly ritual for writing down worries and watching them turn to ash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
